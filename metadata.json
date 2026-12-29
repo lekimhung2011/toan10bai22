@@ -1,0 +1,6 @@
+{
+  "name": "Bài 22: Ba đường conic",
+  "description": "Ứng dụng học tập song ngữ Việt – Anh Toán 10 (KNTT, Tập 2) Bài 22: Ba đường conic với mô phỏng tương tác, phòng thí nghiệm, SGK tương tác, luyện tập và gia sư AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
